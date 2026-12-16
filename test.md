@@ -23,3 +23,7 @@ $$
 $$
 = -\frac{1}{2} \int_0^{2\pi} \int_0^\infty -2r\ e^{-r^2} \ dr\ d\theta
 $$
+
+$$
+= -\frac{1}{2} \int_0^{2\pi} \left[ e^{-r^2} \right]_0^{\infty} \ d\theta
+$$

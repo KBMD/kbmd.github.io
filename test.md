@@ -13,9 +13,13 @@ A^2 = \int_{-\infty}^{\infty} e^{-x^2} dx \int_{-\infty}^{\infty} e^{-y^2} dy \\
 $$
 
 $$
-\qquad = \iint_{\mathbb{R}^2} e^{-(x^2+y^2)} \ dx \ dy
+= \iint_{\mathbb{R}^2} e^{-(x^2+y^2)} \ dx \ dy
 $$
 
 $$
-\qquad = \iint_{\mathbb{R}^2} e^{-r^2} \ r\ dr \ d\theta
+= \iint_{\mathbb{R}^2} e^{-r^2} \ r\ dr \ d\theta
+$$
+
+$$
+= -frac{1}{2} \int_0^{2\pi} \int_0^\infty -2r e^{-r^2} \ dr\ d\theta
 $$

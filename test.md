@@ -27,3 +27,17 @@ $$
 $$
 = -\frac{1}{2} \int_0^{2\pi} \left[ e^{-r^2} \right]_0^{\infty} \ d\theta
 $$
+
+$$
+= -\frac{1}{2} \int_0^{2\pi} [ 0 - 1] \ d\theta
+$$
+
+$$
+= -\frac{1}{2} (-1) (2\pi)
+$$
+
+$$
+A^2 = \pi
+$$
+
+So A = $ \sqrt{\pi} $.

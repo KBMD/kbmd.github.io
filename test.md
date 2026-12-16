@@ -8,9 +8,10 @@ $$
 
 Let A = the definite integral above. Then Consider $A^2$:
 
-```math
+$$
 A^2 = \int_{-\infty}^{\infty} e^{-x^2} dx \int_{-\infty}^{\infty} e^{-y^2} dy \\
+$$
 
+$$
 \qquad = \iint_{\mathbb{R}^2} \exp{-(x^2+y^2)} dx dy
-
-```
+$$

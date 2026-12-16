@@ -15,3 +15,7 @@ $$
 $$
 \qquad = \iint_{\mathbb{R}^2} e^{-(x^2+y^2)} \ dx \ dy
 $$
+
+$$
+\qquad = \iint_{\mathbb{R}^2} e^{-r^2} \ r\ dx \ dy
+$$

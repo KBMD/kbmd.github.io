@@ -13,5 +13,5 @@ A^2 = \int_{-\infty}^{\infty} e^{-x^2} dx \int_{-\infty}^{\infty} e^{-y^2} dy \\
 $$
 
 $$
-\qquad = \iint_{\mathbb{R}^2} e^{-(x^2+y^2)} dx dy
+\qquad = \iint_{\mathbb{R}^2} e^{-(x^2+y^2)} dx \:dy
 $$

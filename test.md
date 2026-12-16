@@ -17,5 +17,5 @@ $$
 $$
 
 $$
-\qquad = \iint_{\mathbb{R}^2} e^{-r^2} \ r\ dx \ dy
+\qquad = \iint_{\mathbb{R}^2} e^{-r^2} \ r\ dr \ d\theta
 $$

@@ -40,4 +40,4 @@ $$
 A^2 = \pi
 $$
 
-So $$ A = \sqrt{\pi} $$.
+So $A = \sqrt{\pi}$ .
